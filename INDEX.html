@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="bgOverlay"></div>
+
+  <div class="container">
+    <h1>Currency Converter</h1>
+
+    <div class="input-group">
+      <label>From Country</label>
+      <div class="country-input">
+        <img id="fromFlag" src="https://flagsapi.com/XX/flat/64.png" alt="From flag" />
+        <input type="text" id="fromCountry" placeholder="e.g. india, united states" autocomplete="off" />
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label>Amount</label>
+      <input type="number" id="amount" placeholder="Enter amount" min="0" step="0.01" />
+    </div>
+
+    <div class="input-group">
+      <label>To Country</label>
+      <div class="country-input">
+        <img id="toFlag" src="https://flagsapi.com/XX/flat/64.png" alt="To flag" />
+        <input type="text" id="toCountry" placeholder="e.g. japan, germany" autocomplete="off" />
+      </div>
+    </div>
+
+    <button onclick="convertCurrency()">Convert</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
